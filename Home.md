@@ -1,0 +1,7 @@
+Welcome to the Sprint-Training-Towing-Machine wiki! 
+
+During the spring semester of 2023, Jeff Yang, Angus Dove, and I worked on developing a sprint training towing machine designed to facilitate assisted speed training for sprinters. This device already exists on the market as the 1080 Sprint from 1080 Motion, but our goal for this project was to replicate the function of this device for a fraction of the cost. 
+
+The mechanics behind the device are very simple: The machine is simply a motor that drives a spool of line. The line is fed onto the spool via a feeder that travels linearly along the length of the spool such that the line never spools up upon itself so the rpm calculation of the spool remains consistent. the feeder achieves this linear motion by using the spool to drive a lead screw in a scavenged garage door linear actuator. A corresponding gear ratio was calculated to ensure the feeder travels slowly enough along the linear actuator so that the line spools up without gaps and in a single layer along the spool.
+
+For the electronics, we used a high-power BLDC electric bike motor and its associated high-power electric speed controller. To calculate the angular velocity of the spool, we encoded it with a high-resolution encoder. The electronics were powered by a set of LiPo batteries. Custom code was written and uploaded to a Teensy board to control the electronics. To achieve the assisted speed function for training, 
