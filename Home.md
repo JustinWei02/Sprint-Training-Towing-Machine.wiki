@@ -1,3 +1,6 @@
+
+![PXL_20230501_120633424](https://github.com/JustinWei02/Sprint-Training-Towing-Machine/assets/40897183/a0786595-827b-4ce2-81ec-68c4a15b15e9)
+![image (1)](https://github.com/JustinWei02/Sprint-Training-Towing-Machine/assets/40897183/a79109dc-e7c9-4afc-8f6a-2e5130c67979)
 Welcome to the Sprint-Training-Towing-Machine wiki! 
 
 During the spring semester of 2023, Jeff Yang, Angus Dove, and I worked on developing a sprint training towing machine designed to facilitate assisted speed training for sprinters. This device already exists on the market as the 1080 Sprint from 1080 Motion, but our goal for this project was to replicate the function of this device for a fraction of the cost. 
